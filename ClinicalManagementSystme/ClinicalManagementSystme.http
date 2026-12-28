@@ -1,0 +1,9 @@
+@ClinicalManagementSystme_HostAddress = http://localhost:5034
+
+GET {{ClinicalManagementSystme_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{ClinicalManagementSystme_HostAddress}}/api/clinics
+Accept: application/json
